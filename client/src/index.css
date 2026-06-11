@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Dezente Scrollbalken für die Wochenansicht */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
